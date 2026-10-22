@@ -288,7 +288,12 @@ Data Science Project - Retail Revenue Decomposition Analysis
 - UCI Machine Learning Repository untuk dataset Online Retail
 - Literatur akademis tentang decomposition analysis
 - Python scientific computing ecosystem (pandas, numpy, scipy, scikit-learn)
-
+- 
+## Data Source
+Dataset: **Online Retail II** (UCI Machine Learning Repository).
+- Author: Daqing Chen (2012).
+- Link: [https://archive.ics.uci.edu/dataset/502/online+retail+ii](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
+- License: CC BY 4.0
 ---
 
 **Untuk pertanyaan atau diskusi, silakan buka issue di repository ini.**
