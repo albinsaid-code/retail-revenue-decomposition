@@ -1,0 +1,14 @@
+REVENUE DECOMPOSITION ANALYSIS - SUMMARY
+============================================================
+
+Dataset: 397,884 transactions, 4,338 customers
+Total Revenue: £8.91M
+Analysis: Top 10 countries vs United Kingdom
+
+AVERAGE FACTOR CONTRIBUTIONS:
+  Customers:  133.0%
+  Frequency:  17.3%
+  Basket:     20.4%
+
+CONCLUSION: ✓ HIPOTESIS TERDUKUNG KUAT
+Jumlah pelanggan adalah faktor dominan yang menjelaskan perbedaan revenue antar kelompok.
