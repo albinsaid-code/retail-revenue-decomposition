@@ -4,7 +4,7 @@
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-CC%20BY%204.0-green)](LICENSE)
 
-Repositori Python untuk **analisis dekomposisi pendapatan retail** menggunakan metode LMDI (Log-Mean Divisia Index). Proyek ini menguji hipotesis bahwa perbedaan pendapatan antar kelompok pelanggan sebagian besar dijelaskan oleh **jumlah pelanggan**, bukan frekuensi pembelian atau nilai keranjang.
+Repositori Python untuk **analisis dekomposisi pendapatan retail** menggunakan metode LMDI (Log-Mean Divisia Index). Proyek ini menguji hipotesis bahwa perbedaan pendapatan antar kelompok pelanggan sebagian besar dapat dijelaskan oleh **jumlah pelanggan**, bukan frekuensi pembelian atau nilai keranjang.
 
 ## Ringkasan Hasil
 
